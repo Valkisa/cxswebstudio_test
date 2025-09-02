@@ -1,0 +1,358 @@
+<!DOCTYPE html>
+<html lang="en">
+<!-- *************************** -->
+
+<div id="follower">
+	<div id="circle1"></div>
+	<div id="circle2"></div>
+  </div>
+<!-- ************************************** -->
+<head>
+	<meta charset="UTF-8">
+	<meta http-equiv="X-UA-Compatible" content="IE=edge">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	
+
+	<title>CXSWebStudio</title>
+	<link rel="icon" type="image/x-icon" href="img/titleLogo.png">
+	<script src="libs/gsap/gsap.min.js" defer></script>
+	<script src="libs/gsap/ScrollTrigger.min.js" defer></script>
+	<script src="libs/gsap/ScrollSmoother.min.js" defer></script>
+
+	<link rel="stylesheet" href="css/main.css">
+	<script src="js/app.js" defer></script>
+
+	<!-- CSS only -->
+	 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" />
+	<link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+	
+	<!-- JavaScript Bundle with Popper -->
+	<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/js/bootstrap.bundle.min.js"
+		integrity="sha384-OERcA2EqjJCMA+/3y+gxIOqMEjwtxJY7qPCqsdltbNJuaOe923+mo//f6V8Qbsw3"
+		crossorigin="anonymous"></script>
+		<script src="https://unpkg.com/boxicons@2.1.4/dist/boxicons.js"></script>
+
+		<script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
+		<script nomodule src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"></script>
+		
+
+</head>
+
+<body>
+	<div class="wrapper">
+		<div class="content">
+			<div class="language-switcher">
+				<button onclick="changeLanguage('en')">English</button>
+				<p>/</p>
+				<button onclick="changeLanguage('bg')">Български</button>
+			  </div>
+<!-- ***************************************************************** -->
+
+			<header class="hero-section">
+				<!-- <img data-speed=".6" class="hero" src="img/imeg.png" alt="Alt"> -->
+				<div class="container">
+					<div data-speed=".75" class="main-header">
+						<h1 class="main-title">CXSWebStudio...</h1>
+						<!-- <h1 class="gradient-animation">CXSWebStudio</h1> -->
+
+					</div>
+				</div>
+			</header>
+<!-- ********************************************************************** -->
+			<div class="portfolio">
+				<div class="container">
+					<main class="gallery">
+
+						<div data-speed=".9" class="gallery__left">
+
+							<img class="gallery__item" src="img/work/1a.jpg" alt="Alt">
+							<img class="gallery__item" src="img/work/2a.jpg" alt="Alt">
+
+							<div class="text-block gallery__item translate">
+								<h2 class="text-block__h " id = "enText2">what we do</h2>
+								<p class="text-block__p " id="enContent2">We offer website development and Discord groups for the UK and Bulgaria. Our services include unique web designs, custom functionality, search engine optimization and mobile optimization. We create and manage community and business Discord groups. We have experience and references from successful projects.</p>
+								<h2 class="text-block__h " id ="bgText2">какво правим</h2>
+								<p class="text-block__p " id="bgContent2">Предлагаме изработка на уебсайтове и Discord групи за Великобритания и България. Нашите услуги включват уникален уеб дизайн, персонализирана функционалност, оптимизация за търсачки и мобилна оптимизация. Ние създаваме и управляваме общностни и бизнес групи в Discord. Имаме опит и препоръки от успешни проекти.</p>
+							</div>
+							<img class="gallery__item" src="img/work/6a.jpg" alt="Alt">
+
+						</div>
+
+						<div data-speed="1.1" class="gallery__right">
+
+							<div class="text-block gallery__item translate">
+								<h2 class="text-block__h " id="enText1">About the CXSWebStudio</h2>
+								<p class="text-block__p " id="enContent1" ><strong>CXSWebStudio</strong> is a web design and website development studio based
+									in London, England. We are creators of quality web services. We build the best
+									websites on the internet.</p>
+									<h2 class="text-block__h " id="bgText1">Относно CXSWebStudio</h2>
+									<p class="text-block__p " id="bgContent1"><strong>CXSWebStudio</strong> е базирано студио за уеб дизайн и разработка на уебсайтове
+										в Лондон, Англия. Ние сме създатели на качествени уеб услуги. Ние изграждаме най-доброто
+										уебсайтове в интернет.</p>
+
+
+
+
+
+							</div>
+
+							<img class="gallery__item" src="img/work/4a.jpg" alt="Alt">
+							<img class="gallery__item" src="img/work/5a.jpg" alt="Alt">
+							<img class="gallery__item" src="img/work/3a.jpg" alt="Alt">
+							<img class="gallery__item" src="img/work/nz.jpg" alt="Alt">
+
+
+
+						</div>
+
+					</main>
+					
+				</div>
+			</div>
+
+			<!-- end section home -->
+			<!-- start section service -->
+		
+			<section class="translate">
+				<div class="row row-2 ">
+				  <h2 class="section-heading" id ="enText3">Our Services</h2> 
+				  <h2 class="section-heading" id ="bgText3">Нашите услуги</h2>
+				</div>
+				<div class="row">
+				  <div class="column">
+					<div class="card translate">
+					  <div class="icon-wrapper">
+						<i class='bx bxs-layer bx-tada'  ></i>
+					  </div>
+					  <h3 id ="enText4">Web Application</h3>
+					  <h3 id ="bgText4">Уеб Приложение</h3>
+					  <p id="enContent3">
+						We also specialize in web application development. Our team is
+						 experienced in building custom web applications tailored to meet 
+						 specific business needs.
+					  </p>
+					  <p id="bgContent3">
+						Ние също сме специализирани в разработката на уеб приложения. Нашият екип е
+							опит в изграждането на персонализирани уеб приложения, пригодени да посрещнат
+							специфични бизнес нужди.
+					  </p>
+					</div>
+				  </div>
+				  <div class="column">
+					<div class="card translate">
+					  <div class="icon-wrapper">
+						<i class='bx bx-bar-chart-square bx-tada'  ></i>
+					  </div>
+					  <h3 id ="enText5">Highly customizable</h3>
+					  <h3 id ="bgText5">нещо си там</h3>
+					  <p id="enContent4">
+						Our web applications are highly customizable to suit your unique
+						 requirements. We understand that every business has specific needs
+						  and preferences, and we strive to provide tailored solutions.
+					  </p>
+					  <p id="bgContent4">Нашите уеб приложения са много адаптивни, за да отговарят на вашите уникални
+						изисквания. Разбираме, че всеки бизнес има специфични нужди
+						и предпочитания и ние се стремим да предоставяме индивидуални решения.</p>
+					</div>
+				  </div>
+				  <div class="column">
+					<div class="card translate">
+					  <div class="icon-wrapper">
+						<i class='bx bxs-data bx-tada'  ></i>
+					  </div>
+					  <h3 id ="enText6">Responsive design</h3>
+					  <h3 id ="bgText6">Адаптивен дизайн</h3>
+					  <p id="enContent5">
+						We prioritize responsive design in our web applications. A responsive
+						 design ensures that your web application adapts and displays seamlessly
+						  across various devices and screen sizes, including desktops, laptops, tablets,
+						   and mobile phones. 
+					  </p>
+					  <p id="bgContent5">
+						Даваме приоритет на адаптивния дизайн в нашите уеб приложения. Отзивчив
+						дизайнът гарантира, че вашето уеб приложение се адаптира и показва безпроблемно
+						на различни устройства и размери на екрана, включително настолни компютри, лаптопи, таблети,
+						и мобилни телефони.
+					  </p>
+					</div>
+				  </div>
+				  <div class="column">
+					<div class="card translate">
+					  <div class="icon-wrapper">
+						<i class='bx bxl-xing bx-tada'></i>
+					  </div>
+					  <h3 id ="enText7">UI / UX Design</h3>
+					  <h3 id="bgText7">UI / UX Design</h3>
+
+					  <p id="enContent6">
+						Our company offers UI/UX design services, which encompass designing the User Interface (UI) and optimizing the User Experience (UX) for web applications and other digital products.
+					  </p>
+					  <p id="bgContent6">
+						Нашата компания предлага услуги по UI/UX дизайн, което включва проектиране на потребителски интерфейс (UI) и оптимизиране на потребителското изживяване (UX) за уеб приложения и други цифрови продукти.
+					  </p>
+					</div>
+				  </div>
+				  <div class="column">
+					<div class="card translate">
+					  <div class="icon-wrapper">
+						<i class='bx bxs-invader bx-tada'></i>
+					  </div>
+					  <h3 id ="enText8">Logo design</h3>
+					  <h3 id ="bgText8">Лого изработка</h3>
+					  <p id="enContent7">
+						Our company offers professional logo design services, providing unique and memorable graphic identities for brands. Our designers strive to understand the core essence of your company and represent it in a visual image.
+					  </p>
+					  <p id="bgContent7">
+
+						Нашата компания предлага професионални услуги за изработка на лога, което включва създаването на уникални и запомнящи се графични идентичности за брандовете. Нашите дизайнери се стремят да разберат сърцевината на вашата компания и да представят тази същност в едно визуално изображение.
+					  </p>
+					</div>
+				  </div>
+				  <div class="column">
+					<div class="card translate">
+					  <div class="icon-wrapper">
+						<i class='bx bxl-discord-alt bx-tada' ></i>
+					  </div>
+					  <h3 id ="enText9">Discord services</h3>
+					  <h3 id ="bgText9">Услуги на Discord</h3>
+					  <p id="enContent8">
+						Server Setup and Configuration: We assist in setting up and configuring
+						 your Discord server according to your specific needs. This includes creating
+						  channels, roles, permissions, and other settings to ensure your server is organized
+						   and optimized for your community.
+					  </p>
+					  <p id="bgContent8">Настройка и конфигуриране на сървър: Ние помагаме при настройката и конфигурирането
+						вашия Discord сървър според вашите специфични нужди. Това включва създаване
+						канали, роли, разрешения и други настройки, за да гарантирате, че вашият сървър е организиран
+						и оптимизиран за вашата общност.</p>
+					</div>
+				  </div>
+				</div>
+			  </section>
+
+			<section >
+				<div class="ContactUs contact__u ">
+					<div class="title row row-2 ">
+
+						<h2 >Get in touch</h2>
+
+					</div>
+				</div>
+				<div class="box ">
+					<div class="contact form ">
+						<div class="">
+						<h3 >Send a message</h3>
+						</div>
+								<form action="https://formspree.io/f/mnqyrerz" method="POST">
+							<div class="FormBox">
+								<div class="row50">
+									<div class="inputBox contact__up">
+										<span>First Name</span>
+										<input type="text" name="FirstName" required placeholder="John">
+									</div>
+									<div class="inputBox contact__up">
+										<span>Last Name</span>
+										<input type="text" name="FamilyName" required placeholder="Doe">
+									</div>
+								</div>
+			
+								<div class="row50">
+									<div class="inputBox contact__up">
+										<span>Email</span>
+										<input type="email" name="email" required placeholder="johndoe@email.com">
+									</div>
+									<div class="inputBox contact__up">
+										<span>Mobile</span>
+										<input type="textnumber" name="mobile" required placeholder="+01 234 56 789">
+									</div>
+								</div>
+								<div class="row100">
+									<div class="inputBox contact__up">
+										<span>Message</span>
+										<input type="text" name="message" required placeholder="Write your message here...">
+									</div>
+								</div>
+								<div class="row100 ">
+									<div class="inputBox ">
+										<input type="submit" value="Send">
+									</div>
+								</div>
+							</div>
+						</form>
+					</div>
+			
+					<div class="contact info contact__item ">
+						<h3 id ="enText12">Contact info</h3>
+						<div class="InfoBox">
+							<div>
+								<span><ion-icon name="location"></ion-icon></span>
+								<p>London <br>United Kingdom</p>
+								
+							</div>
+							<div>
+								<span><ion-icon name="mail"></ion-icon></span>
+								<a class="color" href="mailto:info@cxswebstudio.com">info@cxswebstudio.com</a>
+							</div>
+							<div>
+								<span><ion-icon name="call"></ion-icon></span>
+								<a class="color" href="tel:+0123456789">+44 7426587503</a>
+
+								<a class="color" href="tel:+0123456789">+359 877151578</a>
+							</div>
+							<ul class="sci">
+								<li><a href="#"><ion-icon name="logo-facebook"></ion-icon></a></li>
+								<li><a href="#"><ion-icon name="logo-twitter"></ion-icon></a></li>
+								<li><a href="https://www.instagram.com/cxswebstudio/"><ion-icon name="logo-instagram"></ion-icon></a></li>
+
+							</ul>
+						</div>
+					</div>
+					<div class="contact map contact__item">
+						<iframe src="https://maps.google.com/maps?width=600&amp;height=400&amp;hl=en&amp;q=london&amp;t=&amp;z=14&amp;ie=UTF8&amp;iwloc=B&amp;output=embed" 
+						style="border:0;" 
+						allowfullscreen="" 
+						loading="lazy" 
+						referrerpolicy="no-referrer-when-downgrade"></iframe>
+					</div>
+				</div>
+			</section>
+				<!-- start footer -->
+  <footer>
+    <div class="footer">
+    <div class="rowTwo">
+		<a href="https://www.instagram.com/cxswebstudio/" style="text-decoration: none;">
+        <i class='bx bxl-instagram bx-tada bx-md' style= 'color:#c13584' > </i>
+	</a>
+      
+      <i class='bx bxl-twitter bx-flip-horizontal bx-tada bx-md' style='color:#00acee' ></i>
+      <i class='bx bxl-facebook-square bx-flip-horizontal bx-tada bx-md' style='color:#4267b2'  ></i>
+    </div>
+    
+    <div class="row">
+    <ul>
+      <!-- <li><a href="#home">Home</a></li> -->
+      <!-- <li><a href="#team">Team</a></li> -->
+      <!-- <li><a href="#services">Services</a></li> -->
+      <!-- <li><a href="#contact">Contact us</a></li> -->
+      <li><a href="#">Privacy Policy</a></li>
+      <li><a href="#">Terms & Conditions</a></li>
+   
+    </ul>
+    </div>
+    
+    <div class="row">
+    Copyright © 2023 cxswebstudio - All rights reserved || Designed By: Dando
+    </div>	
+    </div>
+    </footer>
+			  </div>
+
+		</div>
+
+		<button onclick="topFunction()" id="myBtn" title="Go to top"><i class='bx bx-up-arrow-circle bx-flip-horizontal bx-fade-up bx-lg' style='color:#f4efec'  ></i></button>
+
+</body>
+<script>
+	
+</script>
+</html>
